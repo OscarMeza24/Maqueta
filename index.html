@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#a63f00" />
+  <title>FWC26 — Digital Sticker Album</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wght@600;700;800;900&family=Be+Vietnam+Pro:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand route-link" data-route="home" aria-label="Ir al inicio">
+      <span class="brand-ball">⚽</span><span>FWC26</span>
+    </button>
+
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <button class="nav-link route-link is-active" data-route="home">Home</button>
+      <button class="nav-link route-link" data-route="album">Album</button>
+      <button class="nav-link route-link" data-route="sticker">Sticker</button>
+      <button class="nav-link route-link" data-route="profile">Profile</button>
+      <button class="nav-link route-link" data-route="contact">Contact</button>
+    </nav>
+
+    <div class="top-actions">
+      <button class="icon-button" aria-label="Buscar">⌕</button>
+      <button class="avatar-button route-link" data-route="profile" aria-label="Abrir perfil">
+        <img src="assets/nav-avatar.jpg" alt="Avatar del coleccionista" />
+      </button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <section class="view is-active" data-view="home" aria-labelledby="home-title">
+      <div class="home-layout page-shell">
+        <div class="home-main">
+          <article class="hero-card hard-card">
+            <div class="hero-copy">
+              <span class="eyebrow olive">Featured collection</span>
+              <h1 id="home-title">The Shiny<br>Legends</h1>
+              <p>Collect the rarest 2026 World Cup holographic stickers and complete your digital album.</p>
+              <button class="button button-yellow route-link" data-route="album">Open pack</button>
+            </div>
+            <div class="hero-stack" aria-label="Tres cromos destacados">
+              <img class="stack-card stack-one" src="assets/legend-striker.jpg" alt="Cromo de delantero legendario">
+              <img class="stack-card stack-two" src="assets/legend-keeper.jpg" alt="Cromo de portero legendario">
+              <img class="stack-card stack-three" src="assets/legend-player.jpg" alt="Cromo de jugador legendario">
+            </div>
+          </article>
+
+          <section class="recent-section">
+            <div class="section-heading">
+              <h2><span>↶</span> Recent acquisitions</h2>
+              <button class="text-button route-link" data-route="album">View all</button>
+            </div>
+            <div class="sticker-grid">
+              <button class="player-card route-link" data-route="sticker">
+                <span class="badge teal">New</span>
+                <img src="assets/garcia.jpg" alt="E. Garcia">
+                <strong>E. Garcia</strong><small>Mexico</small>
+              </button>
+              <button class="player-card route-link" data-route="sticker">
+                <img src="assets/van-dijk.jpg" alt="M. Van Dijk">
+                <strong>M. Van Dijk</strong><small>Netherlands</small>
+              </button>
+              <button class="player-card route-link" data-route="sticker">
+                <img src="assets/mbappe.jpg" alt="K. Mbappé">
+                <strong>K. Mbappé</strong><small>France</small>
+              </button>
+              <button class="player-card route-link" data-route="sticker">
+                <span class="badge olive">Shiny</span>
+                <img src="assets/messi.jpg" alt="L. Messi">
+                <strong>L. Messi</strong><small>Argentina</small>
+              </button>
+            </div>
+          </section>
+        </div>
+
+        <aside class="home-side">
+          <section class="status-card hard-card">
+            <h2>Album status</h2>
+            <div class="status-row"><strong>Total completion</strong><b>42%</b></div>
+            <div class="progress"><i style="--value:42%"></i></div>
+            <div class="mini-stats">
+              <div><small>Stickers</small><strong>248/600</strong></div>
+              <div><small>Uniques</small><strong>192</strong></div>
+            </div>
+            <button class="button button-rust route-link" data-route="album">Go to album</button>
+          </section>
+
+          <section class="news-section">
+            <h2>▣ Top news</h2>
+            <article class="news-card"><img src="assets/news-stadium.jpg" alt="Estadio"><div><small>Matchday</small><strong>Opening Match Venue Revealed</strong><span>2 hours ago</span></div></article>
+            <article class="news-card"><img src="assets/news-analytics.jpg" alt="Panel de análisis"><div><small>Transfers</small><strong>New “Young Talents” Pack Drops Tomorrow</strong><span>5 hours ago</span></div></article>
+            <article class="news-card"><img src="assets/news-ball.jpg" alt="Balón"><div><small>Community</small><strong>Community Trade: Most Wanted Stickers List</strong><span>Yesterday</span></div></article>
+            <div class="filters"><span>Filter by group</span><button class="selected">Group A</button><button>Group B</button><button>Group C</button></div>
+          </section>
+        </aside>
+      </div>
+    </section>
+
+    <section class="view" data-view="album" aria-labelledby="album-title" hidden>
+      <div class="album-screen page-shell">
+        <div class="album-intro">
+          <span class="eyebrow">My digital album</span>
+          <h1 id="album-title">Your collection starts here</h1>
+          <p>The official FWC26 Digital Album is ready for your stickers. Grab your first pack and start your journey to glory.</p>
+        </div>
+        <div class="empty-sticker hard-card">
+          <div class="empty-icon">▤</div>
+          <strong>Empty slot</strong>
+          <span>Ready for activation</span>
+        </div>
+        <button class="button button-orange route-link" data-route="home"><span>♧</span> Buy packs</button>
+        <small class="token-note">Available from 150 tokens</small>
+      </div>
+      <div class="album-footer">
+        <div><small>Global completion</small><strong>0% <span>/ 648 Stickers</span></strong></div>
+        <div class="album-pills"><span>✺ &nbsp;0 Unique</span><span>▱ &nbsp;0 Duplicates</span></div>
+        <div class="progress album-progress"><i style="--value:1%"></i></div>
+      </div>
+    </section>
+
+    <section class="view" data-view="sticker" aria-labelledby="sticker-title" hidden>
+      <div class="detail-layout page-shell">
+        <div class="sticker-column">
+          <button class="back-link route-link" data-route="album">← &nbsp;Back to collection</button>
+          <article class="big-sticker hard-card">
+            <div class="sticker-head"><div><span class="number-chip">RSA</span><h1 id="sticker-title">Aubrey<br>Modiba</h1></div><span class="shirt-number">23</span></div>
+            <div class="sticker-photo"><img src="assets/aubrey-modiba.jpg" alt="Aubrey Modiba con la selección de Sudáfrica"><span>La figurita<br>imposible</span></div>
+            <div class="sticker-foot"><div><img src="assets/south-africa-flag.jpg" alt="Bandera de Sudáfrica"><strong>South Africa</strong></div><span>Midfielder</span></div>
+          </article>
+        </div>
+
+        <div class="detail-info">
+          <div class="detail-actions"><button class="button button-orange">⊕ &nbsp; Add to album</button><button class="button button-light">↔ &nbsp; Propose swap</button></div>
+          <div class="info-row">
+            <article class="info-card hard-card"><h3>▥ &nbsp;Player profile</h3><div class="profile-stats"><div><small>Height</small><strong>174 <em>cm</em></strong></div><div><small>Weight</small><strong>68 <em>kg</em></strong></div><div><small>Age</small><strong>28</strong></div><div><small>Position</small><strong>LWB</strong></div></div></article>
+            <article class="club-card hard-card"><small>Current club</small><strong>Mamelodi Sundowns</strong><span>⬡ &nbsp;&nbsp; DSTV Premiership</span></article>
+          </div>
+          <article class="collection-card hard-card"><div><strong>Collection progress</strong><b>82%</b></div><div class="progress"><i style="--value:82%"></i><span>14 / 17 RSA stickers collected</span></div></article>
+          <article class="notes-card hard-card"><h3>≋ &nbsp;Collector’s notes</h3><p>“Known as ‘The Postman’ for his delivery, Modiba is a critical piece for the Bafana Bafana backline. This ‘Impossible’ variant features the special holographic finish only found in 1 out of 500 packs.”</p><div><span>#RareVariant</span><span>#RSA23</span><span>#TopMidfielder</span></div></article>
+          <div class="value-row"><article class="value-card rust"><small>Market value</small><strong>450 <em>coins</em></strong></article><article class="value-card"><small>Total prints</small><strong>2,500</strong></article></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" data-view="profile" aria-labelledby="profile-title" hidden>
+      <div class="profile-screen page-shell">
+        <article class="profile-hero hard-card">
+          <span class="eyebrow olive">✺ Official collector</span>
+          <div class="profile-portrait"><img src="assets/profile-avatar.jpg" alt="Alex M. Rodriguez"><span>✎</span></div>
+          <h1 id="profile-title">Alex M. Rodriguez</h1>
+          <p>@alex_sticks_99 • Joined June 2024</p>
+          <div class="profile-numbers"><div><strong>842</strong><small>Stickers</small></div><div><strong>92%</strong><small>Complete</small></div><div><strong>12</strong><small>Rare wins</small></div></div>
+          <div class="profile-progress"><div><span>Global album progress</span><strong>92%</strong></div><div class="progress"><i style="--value:92%"></i></div></div>
+        </article>
+        <div class="profile-menu">
+          <article class="menu-card hard-card"><span class="menu-icon peach">⚙</span><b>›</b><h2>Settings</h2><p>Manage your account, privacy, and collection preferences.</p><div><span>Account</span><span>Privacy</span></div></article>
+          <button class="menu-card hard-card route-link" data-route="contact"><span class="menu-icon teal-bg">?</span><b>›</b><h2>Help & FAQ</h2><p>Need assistance with trades or missing stickers? We’re here.</p><div><span>Live Support</span><span>Trade Guide</span></div></button>
+          <article class="menu-card hard-card"><span class="menu-icon yellow-bg">ⓘ</span><b>›</b><h2>About Us</h2><p>The history of FWC digital collections and our mission.</p><div><span>Mission</span><span>Partners</span></div></article>
+        </div>
+        <button class="button button-rust logout">↪ &nbsp; Log out</button>
+        <footer class="profile-footer"><span>Official Licensed Product of FWC26</span><div>Terms of Service &nbsp;&nbsp; Privacy Policy &nbsp;&nbsp; Cookies</div></footer>
+      </div>
+    </section>
+
+    <section class="view" data-view="contact" aria-labelledby="contact-title" hidden>
+      <div class="contact-screen page-shell">
+        <header class="contact-heading"><span class="eyebrow">Support team</span><h1 id="contact-title">Formulario de contacto</h1><i></i></header>
+        <div class="contact-grid">
+          <form class="contact-form hard-card">
+            <label>Name<input type="text" placeholder="Your full name"></label>
+            <label>Email<input type="email" placeholder="example@football.com"></label>
+            <label>Message<textarea placeholder="How can we help you today?"></textarea></label>
+            <button type="submit" class="button button-orange">Send message &nbsp; ▷</button>
+          </form>
+          <aside class="social-column">
+            <section class="social-box hard-card"><h2>Find us on social media</h2><button><i class="wa">▤</i><strong>WhatsApp</strong><span>→</span></button><button><i class="ig">◎</i><strong>Instagram</strong><span>→</span></button><button><i class="fb">♟</i><strong>Facebook</strong><span>→</span></button></section>
+            <section class="community-card hard-card"><div><small>Community goal</small><strong>Album completion</strong></div><b>74%</b><div class="progress"><i style="--value:74%"></i></div></section>
+          </aside>
+        </div>
+        <section class="featured-section">
+          <h2>Featured collections</h2>
+          <div class="featured-grid">
+            <article class="feature-card"><span>#102</span><img src="assets/featured-player.jpg" alt="Marco Ruiz"><div><small>Midfielder</small><strong>Marco Ruiz</strong></div></article>
+            <article class="feature-card teal-foot"><span>#001</span><img src="assets/featured-stadium.jpg" alt="El Monumental"><div><small>Legendary venue</small><strong>El Monumental</strong></div></article>
+            <article class="feature-card"><span>#245</span><img src="assets/featured-keeper.jpg" alt="Luis Herrera"><div><small>Goalkeeper</small><strong>Luis Herrera</strong></div></article>
+            <article class="feature-card"><span>#058</span><img src="assets/featured-player.jpg" alt="Squadra Azzurra"><div><small>Special team</small><strong>Squadra Azzurra</strong></div></article>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <nav class="mobile-nav" aria-label="Navegación móvil">
+    <button class="route-link is-active" data-route="home"><span>⌂</span>Home</button>
+    <button class="route-link" data-route="album"><span>▤</span>Album</button>
+    <button class="route-link" data-route="sticker"><span>◇</span>Sticker</button>
+    <button class="route-link" data-route="profile"><span>●</span>Profile</button>
+    <button class="route-link" data-route="contact"><span>✉</span>Contact</button>
+  </nav>
+
+  <div class="toast" role="status" aria-live="polite">Message ready — this is a visual prototype.</div>
+  <script src="app.js"></script>
+</body>
+</html>
